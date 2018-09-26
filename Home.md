@@ -37,7 +37,7 @@ We follow the definitions and the reference source code of simple proofs of sequ
 - Prover: The service providing proofs for verifiers
 - Verifier: A client using the prover by providing the input statement x, and verifying the prover provided proofs (by issuing random challenges or by verifying a non-interactive verifier provided proof for {PoSW^Hx(N), x}
 
-## Core Algorithm Use Cases
+## Base Protocol Test Use Cases
 
 ### User case 1 - Basic random challenges verification test
 1. Verifier generates random commitment x and sends it to the prover
