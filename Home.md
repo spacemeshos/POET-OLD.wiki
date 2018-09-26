@@ -1,13 +1,27 @@
-# Core Poet Algorithm Design Notes
+# Core Poet Base Protocol Design Notes
+
+## Overview
+We follow the definitions and the reference source code of simple proofs of sequential work. Please read the paper and analyze the python source code. The base protocol implements the construction defined in the paper.
 
 ## Constants
 - t:int = 21. A statistical security parameter
 - w:int = 256. A statistical security parameter
 
-## Parameters
+## Input
+- n:int - time parameter
+- x:binary {0,1}^w = rndBelow(2^w - 1) - verifier provided input statement
+
+## Definitions (based on inputs and constant values
 - N: The time parameter which we assume is of the form 2^n-1 for an integer n
-- H: (0, 1)^{<= w(n+1)} -> (0, 1)^w as a random oracle
 - M: Memory available to the prover, of the form (t + n*t + 1 + 2^{m+1})*w, 0 <= m <= n
+- H: (0, 1)^{<= w(n+1)} -> (0, 1)^w as a random oracle implemented as sha256 for now
+- φ: Root label computed by PoSW^Hx(N)
+- Prover: The service providing proofs for verifiers
+- Verifier: A client using the prover by providing the input statement x, and verifying the prover provided proofs (by issuing random challenges or by verifying a non-interactive verifier provided proof for {PoSW^Hx(N), x}
+
+Test Scenarios
+1. Verifier random challenges verification
+2. Prover creates a Fiat-Shamir methodology based non-interactive proof for x, and proof is verified by the verifier.
 
 
 
