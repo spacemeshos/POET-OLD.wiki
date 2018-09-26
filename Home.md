@@ -37,21 +37,33 @@ We follow the definitions and the reference source code of simple proofs of sequ
 - Prover: The service providing proofs for verifiers
 - Verifier: A client using the prover by providing the input statement x, and verifying the prover provided proofs (by issuing random challenges or by verifying a non-interactive verifier provided proof for {PoSW^Hx(N), x}
 
-## Test Use Cases
+## Core Algorithm Use Cases
 
-### Basic random challenges verification
+### User case 1 - Basic random challenges verification test
 1. Verifier generates random commitment x and sends it to the prover
 2. Prover computes PoSWH(x,N) by making N sequential queries to H and stores φP
 3. Prover sends φ to verifier
 4. Verifier creates a random challenge γ and sends it to the prover
 5. Prover returns proof τ to the verifier
-6. Verifier computes verifyH() for τ and outputs accept or reject
+6. Verifier computes verifyH() for τ and outputs accept
  
-### NIP Verification
+### Use case 2 - NIP Verification test
 1. Verifier generates random commitment x and sends it to the prover
 2. Prover computes PoSWH(x,N) by making N sequential queries to H and stores φP
 3. Prover creates NIP and sends it to the verifier
-4. Verifier computes verifyH() for NIP and outputs accept or reject
+4. Verifier computes verifyH() for NIP and outputs accept
+
+### User case 3 - Memory requirements verification
+- Use case 1 with a test that prover doesn't use more than M memory
+
+### User case 4 - Bad proof detection
+- Modify use case 1 where a random bit is changed in τ proof returned to the verifier by the prover
+- Verify that verifyH() outputs reject for the verifier
+
+### User case 5 - Bad proof detection
+- Modify use case 2 where a random bit is changed in the NIP returned to the verifier by the prover
+- Verify that verifyH() outputs reject for the verifier
+
 
 
 
