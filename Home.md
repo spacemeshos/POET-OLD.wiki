@@ -11,15 +11,19 @@ We follow the definitions and the reference source code of simple proofs of sequ
 - n:int - time parameter
 - x:binary {0,1}^w = rndBelow(2^w - 1) - verifier provided input statement
 
-## Definitions (based on inputs and constant values
-- N: The time parameter which we assume is of the form 2^n-1 for an integer n
-- M: Memory available to the prover, of the form (t + n*t + 1 + 2^{m+1})*w, 0 <= m <= n
-- H: (0, 1)^{<= w(n+1)} -> (0, 1)^w as a random oracle implemented as sha256 for now
-- φ: Root label computed by PoSW^Hx(N)
+## Definitions
+- N : The time parameter which we assume is of the form 2^n-1 for an integer n
+- M : Memory available to the prover, of the form (t + n*t + 1 + 2^{m+1})*w, 0 <= m <= n
+- H : (0, 1)^{<= w(n+1)} -> (0, 1)^w as a random oracle implemented as sha256 for now
+- φ : Root label computed by PoSW^Hx(N)
+- φP : Result of PoSW^Hx(N) stored by prover
+- γ : (0,1}^(t*w) A random challenge sampled by verifier and sent to prover for interactive proofs
+- τ := openH(χ,N,φP,γ) proof computed by prover based on verifier provided challenge γ
+- verifyH(χ,N,φ,γ,τ) ∈ {accept,reject} - function computed by verifier based on prover provided proof τ 
 - Prover: The service providing proofs for verifiers
 - Verifier: A client using the prover by providing the input statement x, and verifying the prover provided proofs (by issuing random challenges or by verifying a non-interactive verifier provided proof for {PoSW^Hx(N), x}
 
-Test Scenarios
+## Test Scenarios
 1. Verifier random challenges verification
 2. Prover creates a Fiat-Shamir methodology based non-interactive proof for x, and proof is verified by the verifier.
 
