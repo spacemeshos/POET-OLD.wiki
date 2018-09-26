@@ -31,15 +31,28 @@ We follow the definitions and the reference source code of simple proofs of sequ
 
 - NIP (Non-interactive proof): a proof τ created by computing openH for the challenge γ := (H(φ,1),...H(φ,t)). e.g. without receiving γ from the verifier. Verifier asks for the NIP and verifies it like any other openH using verifyH.
 
-- verifyH(x,N,φ,γ,τ) ∈ {accept,reject} - function computed by verifier based on prover provided proof τ.
+- verifyH(x,N,φ,γ,τ) ∈ {accept, reject} - function computed by verifier based on prover provided proof τ.
 
+### Actors (should be implemented as types)
 - Prover: The service providing proofs for verifiers
-
 - Verifier: A client using the prover by providing the input statement x, and verifying the prover provided proofs (by issuing random challenges or by verifying a non-interactive verifier provided proof for {PoSW^Hx(N), x}
 
-## Test Scenarios
-1. Verifier random challenges verification
-2. Prover creates a Fiat-Shamir methodology based non-interactive proof for x, and proof is verified by the verifier.
+## Test Use Cases
+
+### Basic random challenges verification
+1. Verifier generates random commitment x and sends it to the prover
+2. Prover computes PoSWH(x,N) by making N sequential queries to H and stores φP
+3. Prover sends φ to verifier
+4. Verifier creates a random challenge γ and sends it to the prover
+5. Prover returns proof τ to the verifier
+6. Verifier computes verifyH() for τ and outputs accept or reject
+ 
+### NIP Verification
+1. Verifier generates random commitment x and sends it to the prover
+2. Prover computes PoSWH(x,N) by making N sequential queries to H and stores φP
+3. Prover creates NIP and sends it to the verifier
+4. Verifier computes verifyH() for NIP and outputs accept or reject
+
 
 
 
