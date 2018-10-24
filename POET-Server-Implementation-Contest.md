@@ -11,6 +11,8 @@
 ## Criteria
 - Contesters are expected to design an implement a solution to the task themselves without coding assistance from other developers as the goal of the contest is to award great developers for their skills, talent and creativity
 - Submissions will be judged according to the criteria described in the [github issue describing the task](https://github.com/spacemeshos/POET/issues/4)
+
+## Prizes
 - The top 3 contesters will be awarded in Ethereum cryptocurrency (based on the exchange rate at the date of payment) as follows:
 
   - 1st place: $1500 USD
