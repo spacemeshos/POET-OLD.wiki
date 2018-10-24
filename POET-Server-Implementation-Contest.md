@@ -1,14 +1,14 @@
 **THIS IS A DRAFT - THE CONTEST IS NOT ANNOUNCED YET - TERMS HERE ARE NOT FINAL**
 
 ## Overview
-- The Contest is only open to software developers who are allegeable to work in the US and who would like to apply to work full time in Spacemesh NY office in [this position](https://spacemesh.io/core-developer-nyc/)
 - This page describes the terms and conditions of the contest for building the POET C++ server as described in [this task](https://github.com/spacemeshos/POET/issues/4).
 - Contesters may apply to participate in the contest via Gitcoin (link will be added here)
 - Only applicants who match the acceptance criteria according to Spacemesh open source maintainers and research team, will be approved to participate in the contest.
-- Contesters are expected to communicate with the Spacemesh open source maintainer(s) and research team members who will be available to answer technical questions about the task. 
+- Accepted contesters are expected to communicate with the Spacemesh open source maintainer(s) and research team members who will be available to answer technical questions about the task. 
 - Spacemesh open source maintainers and research team are available to answer any questions on the [POET dev chat](https://gitter.im/spacemesh-os/poet)
 
 ## Criteria
+- The Contest is only open to software developers who are allegeable to work in the US and who would like to apply to work full time in Spacemesh NY office in [this position](https://spacemesh.io/core-developer-nyc/)
 - Contesters are expected to design an implement a solution to the task themselves without coding assistance from other developers as the goal of the contest is to award great developers for their skills, talent and creativity
 - Submissions will be judged according to the criteria described in the [github issue describing the task](https://github.com/spacemeshos/POET/issues/4)
 
