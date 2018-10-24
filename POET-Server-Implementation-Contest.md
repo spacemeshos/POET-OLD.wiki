@@ -9,8 +9,8 @@
 - Submissions will be judged according to the criteria described in the [github issue describing the task](https://github.com/spacemeshos/POET/issues/4)
 - The top 3 contesters will be awarded in Ethereum cryptocurrency (based on the exchange rate at the date of payment) as follows:
 
--- #1 place: $1500 USD
--- #2 place: $750 USD
--- #3 place: $375 USD
+  - #1 place: $1500 USD
+  - #2 place: $750 USD
+  - #3 place: $375 USD
 
 ## Terms
