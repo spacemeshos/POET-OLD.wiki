@@ -1,4 +1,5 @@
 ## Overview
+- The Contest is only open to developers who are allegeable to work in the US and who would like to apply to work full time in Spacemesh NY office in [this position](https://spacemesh.io/core-developer-nyc/)
 - This page describes the terms and conditions of the contest for building the POET C++ server as described in [this task](https://github.com/spacemeshos/POET/issues/4).
 - Contesters may apply to participate in the contest via Gitcoin (link will be added here)
 - Contesters are expected to communicate with the Spacemesh open source maintainer(s) and research team members who will be available to answer technical questions about the task. 
@@ -9,8 +10,8 @@
 - Submissions will be judged according to the criteria described in the [github issue describing the task](https://github.com/spacemeshos/POET/issues/4)
 - The top 3 contesters will be awarded in Ethereum cryptocurrency (based on the exchange rate at the date of payment) as follows:
 
-  - #1 place: $1500 USD
-  - #2 place: $750 USD
-  - #3 place: $375 USD
+  - 1st place: $1500 USD
+  - 2nd place: $750 USD
+  - 3rd place: $375 USD
 
 ## Terms
