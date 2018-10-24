@@ -14,6 +14,6 @@
   - 2nd place: $750 USD
   - 3rd place: $375 USD
 
-- The top 3 contesters w
+- The top 3 contesters will be invited for an interview in NY for the full time [core developer position](https://spacemesh.io/core-developer-nyc/)
 
 ## Terms
