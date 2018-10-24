@@ -1,4 +1,5 @@
-* THIS IS A DRAFT - THE CONTEST IS NOT ANNOUNCED YET - TERMS HERE ARE NOT FINAL * 
+**THIS IS A DRAFT - THE CONTEST IS NOT ANNOUNCED YET - TERMS HERE ARE NOT FINAL**
+
 ## Overview
 - The Contest is only open to software developers who are allegeable to work in the US and who would like to apply to work full time in Spacemesh NY office in [this position](https://spacemesh.io/core-developer-nyc/)
 - This page describes the terms and conditions of the contest for building the POET C++ server as described in [this task](https://github.com/spacemeshos/POET/issues/4).
